@@ -1,0 +1,86 @@
+body{
+    background-image: url(2025-08-03-19-46-06.png.png);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-attachment: scroll;
+    background-attachment: fixed;
+    background-position: center;
+    font-family: Arial;
+    margin: 20px;
+    padding: 20px;
+}
+
+header{
+    border-radius: 10px;
+    background-color: rgba(0, 0, 0, 0.368);
+    padding: 10px;
+    text-align: center;
+}
+
+nav{
+    display: flex;
+    flex-direction: row;
+    background-color: rgba(0, 0, 0, 0.44);
+}
+
+nav a{
+    color: white;
+    padding: 20px;
+    text-decoration: none;
+}
+
+nav a:hover{
+    background-color: rgba(61, 61, 61, 0.36);
+}
+
+section{
+    color: rgb(255, 255, 255);
+    background-color: rgba(0, 0, 0, 0.563);
+    padding: 10px;
+    
+}
+
+footer{
+    color: white;
+    background-color: rgba(0, 0, 255, 0.374);
+    padding: 10px;
+}
+
+nav{
+    margin-top: 20px;
+    border-radius: 10px;
+}
+
+section{
+    margin-top: 20px;
+    border-radius: 10px;
+}
+
+footer{
+    margin-top: 20px;
+    border-radius: 10px;
+}
+
+header{
+    box-shadow: 10px 10px 10px rgba(0, 0, 5, 0.392);
+}
+
+nav{
+    box-shadow: 10px 10px 10px rgba(0, 0, 5, 0.386);
+}
+
+section{
+    box-shadow: 10px 10px 10px rgba(0, 0, 5, 0.375);
+}
+
+footer{
+    box-shadow: 10px 10px 10px rgba(0, 0, 5, 0.304);
+}
+
+section{
+    text-align: justify;
+}
+
+footer{
+    text-align: center;
+}
